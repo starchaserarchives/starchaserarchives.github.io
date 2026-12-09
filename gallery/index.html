@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visual gallery from the Starchaser Archives literary universe.">
+    <title>Gallery — Starchaser Archives</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/gallery.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="site-brand" href="../index.html">
+                <span class="brand-name">Starchaser Archives</span>
+                <span class="brand-subtitle">A literary collection</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <a href="../index.html">Home</a>
+                <a href="../books/index.html">Books</a>
+                <a href="../characters/index.html">Characters</a>
+                <a href="index.html" class="active">Gallery</a>
+                <a href="../author/index.html">Author</a>
+                <a href="https://forms.gle/CD9HVNZaxgQsKit28" class="feedback-link" target="_blank" rel="noopener noreferrer">Feedback / Questions</a>
+            </nav>
+            <div class="header-actions">
+                <span class="archive-status"><span class="status-dot"></span>ARCHIVE ONLINE</span>
+                <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">☾</button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="gallery-page">
+        <section class="gallery-hero">
+            <div class="container">
+                <p class="eyebrow">VISUAL COLLECTION</p>
+                <h1 class="page-title">Gallery</h1>
+                <p class="section-description">A look at the places, people, designs, and ideas behind the stories.</p>
+            </div>
+        </section>
+
+        <section class="gallery-section container">
+            <div class="gallery-filters" id="galleryFilters" aria-label="Filter gallery by category"></div>
+            <div class="gallery-grid" id="galleryGrid" aria-live="polite">
+                <p class="empty-state">Loading gallery...</p>
+            </div>
+        </section>
+    </main>
+
+    <div class="gallery-lightbox" id="galleryLightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">×</button>
+        <button class="lightbox-nav lightbox-previous" id="lightboxPrevious" aria-label="Previous image">‹</button>
+        <figure class="lightbox-figure">
+            <img id="lightboxImage" alt="">
+            <figcaption>
+                <strong id="lightboxTitle"></strong>
+                <span id="lightboxDescription"></span>
+            </figcaption>
+        </figure>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-main">
+                <div>
+                    <a class="site-brand" href="../index.html">
+                        <span class="brand-name">Starchaser Archives</span>
+                        <span class="brand-subtitle">A literary collection</span>
+                    </a>
+                    <p class="footer-description">A visual companion to the stories and characters of Starchaser Archives.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="../books/index.html">Books</a>
+                    <a href="../characters/index.html">Characters</a>
+                    <a href="index.html">Gallery</a>
+                    <a href="../author/index.html">Author</a>
+                    <a href="https://forms.gle/CD9HVNZaxgQsKit28" class="feedback-link" target="_blank" rel="noopener noreferrer">Feedback / Questions</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© <span data-current-year></span> Starchaser Archives</span>
+                <span>An independent literary collection.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/gallery.js"></script>
+</body>
+</html>
