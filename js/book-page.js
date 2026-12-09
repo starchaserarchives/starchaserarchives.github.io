@@ -2,11 +2,8 @@
 const BOOK_DATA_PATH = "../data/books.json";
 const COMPLETED_KEY = "starchaser-completed-books";
 
-// Only Rhealline currently has reader chapters prepared.
-// Add other book IDs here as their chapters become available.
-const READER_AVAILABLE_BOOKS = [
-    "rhealline"
-];
+// A reading edition is available when the publication is released
+// and at least one chapter has been added to its data entry.
 
 const bookId = document.body.dataset.bookId;
 const pageRoot = document.getElementById("bookPageContent");
@@ -57,6 +54,21 @@ function getCoverMarkup(book) {
     `;
 }
 
+function renderUnavailablePage() {
+    document.title = "Publication Unavailable | Starchaser Archives";
+
+    pageRoot.innerHTML = `
+        <section class="book-locked">
+            <div class="book-locked-mark" aria-hidden="true">✳</div>
+            <h1>Publication unavailable</h1>
+            <p>This publication is not currently available.</p>
+            <a class="button button-primary" href="index.html">
+                Return to Catalogue
+            </a>
+        </section>
+    `;
+}
+
 function renderLockedPage() {
     document.title = "Publication Access Restricted | Starchaser Archives";
 
@@ -65,9 +77,8 @@ function renderLockedPage() {
             <div class="book-locked-mark" aria-hidden="true">✳</div>
             <h1>Publication access restricted</h1>
             <p>
-                This publication remains unavailable.
-                Complete the other eleven books in the suggested
-                reading collection to access it.
+                This publication will be revealed after the required
+                reading collection has been completed.
             </p>
             <a class="button button-primary" href="index.html">
                 Return to Catalogue
@@ -80,7 +91,10 @@ function renderBookPage(book, allBooks) {
     document.title = `${book.title} | Starchaser Archives`;
 
     const order = String(book.order).padStart(2, "0");
-    const readerAvailable = READER_AVAILABLE_BOOKS.includes(book.id);
+    const readerAvailable =
+        book.status === "available" &&
+        Array.isArray(book.chapters) &&
+        book.chapters.length > 0;
     const completed = getCompletedBooks().includes(book.id);
 
     const readingAction = readerAvailable
@@ -127,6 +141,16 @@ function renderBookPage(book, allBooks) {
                 <p class="book-synopsis-label">About this publication</p>
                 <p class="book-synopsis">${escapeHTML(book.synopsis || "Description to be announced.")}</p>
 
+                ${book.releaseStatus === "work-in-progress" ? `
+            <div class="book-page-notice">
+            <strong>Work in Progress</strong>
+            <p>
+                This publication is being released in installments.
+                New chapters will be added as the manuscript develops.
+            </p>
+            </div>
+            ` : ""}
+            
                 <div class="book-details">
                     <div>
                         <p class="book-details-label">Collection</p>
@@ -190,6 +214,11 @@ async function initializeBookPage() {
                     </a>
                 </section>
             `;
+            return;
+        }
+
+        if (book.status !== "available") {
+            renderUnavailablePage();
             return;
         }
 

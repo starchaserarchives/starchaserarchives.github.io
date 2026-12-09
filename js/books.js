@@ -1,4 +1,3 @@
-
 /* =================================
    STARCHASER ARCHIVES
    BOOK CATALOGUE
@@ -25,18 +24,94 @@ function readLocalArray(key) {
     }
 }
 
+function readLocalObject(key) {
+    try {
+        const value = JSON.parse(localStorage.getItem(key));
+        return value && typeof value === "object" && !Array.isArray(value)
+            ? value
+            : {};
+    } catch {
+        return {};
+    }
+}
+
 function getCompletedBookIds() {
     return readLocalArray(BOOK_COMPLETION_KEY);
 }
 
+function getBookProgress() {
+    return readLocalObject(BOOK_PROGRESS_KEY);
+}
+
+function isBookAvailable(book) {
+    return book.status === "available";
+}
+
 function isFinalBookUnlocked() {
     const completed = getCompletedBookIds();
-
     const firstEleven = catalogueBooks.filter(
         book => !book.lockedUntilAllComplete
     );
 
-    return firstEleven.every(book => completed.includes(book.id));
+    return firstEleven.length > 0 &&
+        firstEleven.every(book => completed.includes(book.id));
+}
+
+function formatDate(value, includeTime = false) {
+    if (!value) return "Not yet updated";
+
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) return "Not yet updated";
+
+    const options = includeTime
+        ? { dateStyle: "medium", timeStyle: "short" }
+        : { year: "numeric", month: "short", day: "numeric" };
+
+    return new Intl.DateTimeFormat(undefined, options).format(date);
+}
+
+function getChapterLabelForBook(book, chapterIndex) {
+    const chapter = book.chapters?.[chapterIndex];
+    if (!chapter) return "Not started";
+
+    const type = (chapter.type || "chapter").toLowerCase();
+
+    if (type === "prologue") return "Prologue";
+    if (type === "epilogue") return "Epilogue";
+
+    if (type === "chapter") {
+        const number = book.chapters
+            .slice(0, chapterIndex + 1)
+            .filter(item => (item.type || "chapter").toLowerCase() === "chapter")
+            .length;
+        return `Chapter ${number}`;
+    }
+
+    return chapter.title || `Section ${chapterIndex + 1}`;
+}
+
+function getLatestChapterLabel(book) {
+    const chapters = Array.isArray(book.chapters) ? book.chapters : [];
+    if (chapters.length === 0) return "Not available";
+
+    const epilogueIndex = chapters.findIndex(
+        chapter => (chapter.type || "chapter").toLowerCase() === "epilogue"
+    );
+    if (epilogueIndex !== -1) return "Epilogue";
+
+    const chapterIndexes = chapters
+        .map((chapter, index) => ({
+            chapter,
+            index,
+            type: (chapter.type || "chapter").toLowerCase()
+        }))
+        .filter(item => item.type === "chapter");
+
+    if (chapterIndexes.length) {
+        return getChapterLabelForBook(book, chapterIndexes.at(-1).index);
+    }
+
+    return getChapterLabelForBook(book, chapters.length - 1);
 }
 
 /* --------------------------------
@@ -63,9 +138,11 @@ async function loadCatalogue() {
 
 function renderStatistics() {
     const completed = getCompletedBookIds();
+    const unlocked = isFinalBookUnlocked();
 
-    const availableBooks = catalogueBooks.filter(
-        book => !book.lockedUntilAllComplete
+    const availableBooks = catalogueBooks.filter(book =>
+        isBookAvailable(book) &&
+        (!book.lockedUntilAllComplete || unlocked)
     );
 
     const completedCount = availableBooks.filter(
@@ -84,6 +161,8 @@ function renderStatistics() {
 
 /* --------------------------------
    SUGGESTED READING ORDER
+   Unavailable entries keep their place,
+   but their identifying information is blank.
 -------------------------------- */
 
 function renderReadingOrder() {
@@ -97,20 +176,22 @@ function renderReadingOrder() {
         .slice()
         .sort((a, b) => a.order - b.order)
         .forEach(book => {
+            const available = isBookAvailable(book);
             const isLocked = book.lockedUntilAllComplete && !unlocked;
+            const isVisible = available && !isLocked;
             const isCompleted = completed.includes(book.id);
 
-            const entry = document.createElement(
-                isLocked ? "div" : "a"
-            );
-
+            const entry = document.createElement(isVisible ? "a" : "div");
             entry.className = "order-entry";
 
-            if (isCompleted) entry.classList.add("completed");
-            if (isLocked) entry.classList.add("locked");
+            if (isVisible && isCompleted) entry.classList.add("completed");
+            if (!isVisible) entry.classList.add("unavailable");
 
-            if (!isLocked) {
+            if (isVisible) {
                 entry.href = `../${book.page}`;
+                entry.setAttribute("aria-label", `${book.title}, reading position ${book.order}`);
+            } else {
+                entry.setAttribute("aria-label", `Publication ${book.order} is not currently available`);
             }
 
             const number = document.createElement("span");
@@ -120,24 +201,24 @@ function renderReadingOrder() {
             const details = document.createElement("div");
 
             const title = document.createElement("h3");
-            title.textContent = isLocked
-                ? " "
-                : book.title;
-
             const description = document.createElement("p");
-            description.textContent = isLocked
-                ? "Complete the first eleven books to reveal this publication."
-                : book.category;
+
+            if (isVisible) {
+                title.textContent = book.title;
+                description.textContent = book.category;
+            } else {
+                title.textContent = "";
+                description.textContent = "";
+                details.setAttribute("aria-hidden", "true");
+            }
 
             details.append(title, description);
 
             const status = document.createElement("span");
             status.className = "order-status";
-            status.textContent = isLocked
-                ? "—"
-                : isCompleted
-                    ? "✓"
-                    : "→";
+            status.textContent = isVisible
+                ? (isCompleted ? "✓" : "→")
+                : "";
 
             entry.append(number, details, status);
             container.appendChild(entry);
@@ -148,73 +229,74 @@ function renderReadingOrder() {
    BOOK CARDS
 -------------------------------- */
 
-function createBookCard(book, completed, unlocked) {
-    const isLocked = book.lockedUntilAllComplete && !unlocked;
+function createBookCard(book, completed, progress) {
     const isCompleted = completed.includes(book.id);
+    const saved = progress[book.id];
 
     const article = document.createElement("article");
-
     article.className = "catalogue-book";
-
     if (isCompleted) article.classList.add("completed");
-    if (isLocked) article.classList.add("locked-book");
 
-    const link = document.createElement(isLocked ? "div" : "a");
-
+    const link = document.createElement("a");
     link.className = "catalogue-book-link";
-
-    if (!isLocked) {
-        link.href = `../${book.page}`;
-    }
+    link.href = `../${book.page}`;
 
     const cover = document.createElement("div");
     cover.className = "catalogue-cover";
 
-    if (isLocked) {
-        cover.classList.add("locked-cover");
-    }
-
-    if (isCompleted) {
-        cover.classList.add("completed-cover");
-    }
-
-    if (book.cover && !isLocked) {
+    if (book.cover) {
         const image = document.createElement("img");
         image.src = `../${book.cover}`;
         image.alt = `${book.title} cover`;
+        image.loading = "lazy";
         cover.appendChild(image);
     } else {
         const placeholder = document.createElement("span");
         placeholder.className = "catalogue-cover-placeholder";
-        placeholder.textContent = isLocked ? "?" : "✦";
+        placeholder.textContent = "✦";
         cover.appendChild(placeholder);
     }
 
+    if (isCompleted) cover.classList.add("completed-cover");
     link.appendChild(cover);
 
     const category = document.createElement("span");
     category.className = "book-category-label";
-    category.textContent = isLocked
-        ? " "
-        : book.category.toUpperCase();
+    category.textContent = book.category.toUpperCase();
 
     const title = document.createElement("h4");
-    title.textContent = isLocked
-        ? " "
-        : book.title;
+    title.textContent = book.title;
 
     const description = document.createElement("p");
+    description.textContent = book.synopsis || "";
 
-    if (isLocked) {
-        description.textContent =
-            "Complete all eleven other books to reveal this publication.";
-    } else {
-        description.textContent = book.synopsis;
-    }
+    const metadata = document.createElement("dl");
+    metadata.className = "book-update-meta";
 
-    article.append(link, category, title, description);
+    const lastChapter = saved
+        ? (saved.chapterLabel || getChapterLabelForBook(book, saved.chapter))
+        : "Not started";
 
-    if (isCompleted && !isLocked) {
+    const metadataRows = [
+        ["Last chapter read", lastChapter],
+        ["Last read", saved?.lastRead ? formatDate(saved.lastRead, true) : "Not yet read"],
+        ["Latest chapter", getLatestChapterLabel(book)],
+        ["Last updated", formatDate(book.lastUpdated)]
+    ];
+
+    metadataRows.forEach(([label, value]) => {
+        const row = document.createElement("div");
+        const term = document.createElement("dt");
+        const detail = document.createElement("dd");
+        term.textContent = label;
+        detail.textContent = value;
+        row.append(term, detail);
+        metadata.appendChild(row);
+    });
+
+    article.append(link, category, title, description, metadata);
+
+    if (isCompleted) {
         const completion = document.createElement("span");
         completion.className = "book-completion-label";
         completion.textContent = "✓ Completed";
@@ -230,23 +312,20 @@ function createBookCard(book, completed, unlocked) {
 
 function renderCollections() {
     const container = document.getElementById("bookCollections");
-
     const completed = getCompletedBookIds();
+    const progress = getBookProgress();
     const unlocked = isFinalBookUnlocked();
 
     container.innerHTML = "";
 
     collectionOrder.forEach(category => {
-        const groupBooks = catalogueBooks.filter(
-            book => book.category === category
+        const groupBooks = catalogueBooks.filter(book =>
+            book.category === category &&
+            isBookAvailable(book) &&
+            (!book.lockedUntilAllComplete || unlocked)
         );
 
         const visibleBooks = groupBooks.filter(book => {
-            const isLocked = book.lockedUntilAllComplete && !unlocked;
-
-            // The reserved publication remains visible regardless of filter.
-            if (isLocked) return true;
-
             const isCompleted = completed.includes(book.id);
 
             if (activeFilter === "read") return isCompleted;
@@ -277,9 +356,7 @@ function renderCollections() {
         visibleBooks
             .sort((a, b) => a.order - b.order)
             .forEach(book => {
-                grid.appendChild(
-                    createBookCard(book, completed, unlocked)
-                );
+                grid.appendChild(createBookCard(book, completed, progress));
             });
 
         group.append(heading, grid);
@@ -290,9 +367,10 @@ function renderCollections() {
         const empty = document.createElement("div");
         empty.className = "filter-empty";
         empty.textContent = activeFilter === "read"
-            ? "You haven't completed any books yet."
-            : "There are no unread books in this collection.";
-
+            ? "You haven't completed any available publications yet."
+            : activeFilter === "unread"
+                ? "There are no unread available publications."
+                : "No publications are currently available.";
         container.appendChild(empty);
     }
 }
@@ -322,11 +400,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         await loadCatalogue();
     } catch (error) {
         console.error(error);
-
-        document.getElementById("bookCollections").innerHTML =
-            '<div class="empty-state">The catalogue could not be loaded.</div>';
-
-        document.getElementById("readingOrderList").innerHTML =
-            '<div class="empty-state">The reading order could not be loaded.</div>';
+        document.getElementById("bookCollections").textContent =
+            "The publication catalogue could not be loaded.";
     }
 });
