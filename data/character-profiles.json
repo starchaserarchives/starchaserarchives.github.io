@@ -217,7 +217,6 @@
               "items": [
                 "Adaptable, intelligent, and willing to take initiative.",
                 "Often appears barely expressive.",
-                "Waits approximately five seconds before reacting to food.",
                 "Follows the principle of reacting only when necessary."
               ]
             },
@@ -261,22 +260,8 @@
               ]
             }
           ]
-        },
-        {
-          "id": "appearances",
-          "title": "Publication appearances",
-          "paragraphs": [],
-          "items": [
-            "Rhealline",
-            "Drop",
-            "Race Day",
-            "Contract",
-            "Starchaser 2",
-            "Kurohana",
-            "01100100"
-          ]
         }
-      ]
+             ]
     },
     {
       "id": "tokisaki",
@@ -513,663 +498,366 @@
           "id": "relationships",
           "title": "Relationships",
           "paragraphs": [
-            "Tokisaki lives with Rhealline and Rhea, gradually becoming more comfortable with both of them. As Rhealline’s circle of friends grows, Tokisaki slowly finds her place among the group. She develops a particularly easy rapport with Darren, whose age and somewhat childish nature resemble her own."
+            "Tokisaki lives with Rhealline, gradually becoming more comfortable with both of them. As Rhealline’s circle of friends grows, Tokisaki slowly finds her place among the group. She develops a particularly easy rapport with Darren, whose age and somewhat childish nature resemble her own."
           ],
           "usePeriodVariant": true
-        },
-        {
-          "id": "appearances",
-          "title": "Publication appearances",
-          "items": [
-            "Rhealline",
-            "Combat Collections",
-            "Drop",
-            "Race Day",
-            "you shouldnt be reading this"
-          ]
         }
       ]
     },
+{
+  "id": "felix",
+  "name": "Felix Starchaser",
+  "role": "Supporting Character",
+  "firstAppearance": "Rhealline",
+  "chronologicalDebut": "Rhealline",
+  "tags": [
+    "HARUNIAN",
+    "MALE",
+    "STARCHASER INDUSTRIES"
+  ],
+  "portrait": "",
+  "permanentInfo": [
     {
-      "id": "felix",
-      "name": "Felix",
-      "role": "Principal Cast",
-      "subtitle": "Rhealline's father figure",
-      "firstAppearance": "",
-      "chronologicalDebut": "",
-      "tags": [
-        "PRINCIPAL CAST"
-      ],
-      "portrait": "",
-      "permanentInfo": [
-        {
-          "heading": "CLASSIFICATION",
-          "fields": [
-            {
-              "label": "Directory category",
-              "value": "Principal Cast"
-            }
-          ]
-        },
-        {
-          "heading": "PERSONAL INFORMATION",
-          "fields": [
-            {
-              "label": "Family",
-              "value": "Husband of Rhea Watson"
-            },
-            {
-              "label": "Family",
-              "value": "Father of Rhealline"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Navy"
-            }
-          ]
-        },
-        {
-          "heading": "AFFILIATIONS",
-          "fields": [
-            {
-              "label": "Organizations",
-              "value": "Starchaser family"
-            }
-          ]
-        }
-      ],
-      "periods": [
-        {
-          "id": "profile",
-          "label": "PROFILE",
-          "description": "Currently indexed information. Additional periods will be added when their publication-specific details are established.",
-          "unlockAfter": [],
-          "fields": []
-        }
-      ],
-      "sections": [
-        {
-          "id": "overview",
-          "title": "Overview",
-          "paragraphs": [
-            "Felix is one of the two people at the centre of Rhealline's family. Together with Rhea, he occupies an important place in her life and in the history behind the Starchaser family."
-          ]
-        },
-        {
-          "id": "background",
-          "title": "Background",
-          "paragraphs": [
-            "Felix is Rhea's husband and Rhealline's father. His connection to the Starchaser family and a ring he leaves with Rhealline are significant to her story."
-          ]
-        },
-        {
-          "id": "personality",
-          "title": "Personality",
-          "paragraphs": [
-            "His established role is closely tied to family, legacy, and the history of Starchaser. Further personal details are best introduced through his dedicated backstory."
-          ]
-        },
-        {
-          "id": "details",
-          "title": "Additional information",
-          "facts": [
-            {
-              "label": "Family",
-              "value": "Husband of Rhea Watson"
-            },
-            {
-              "label": "Family",
-              "value": "Father of Rhealline"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Navy"
-            }
-          ]
-        }
+      "heading": "PERSONAL DETAILS",
+      "fields": [
+        { "label": "Full name", "value": "Felix Starchaser" },
+        { "label": "Date of birth", "value": "N/A" },
+        { "label": "Gender", "value": "Male" },
+        { "label": "Nationality", "value": "Harunian" },
+        { "label": "Country of origin", "value": "Republic of Harunia" }
       ]
     },
     {
-      "id": "rhea",
-      "name": "Rhea Watson",
-      "role": "Principal Cast",
-      "subtitle": "Director of Starchaser Armory",
-      "firstAppearance": "",
-      "chronologicalDebut": "",
-      "tags": [
-        "PRINCIPAL CAST"
-      ],
-      "portrait": "",
-      "permanentInfo": [
-        {
-          "heading": "CLASSIFICATION",
-          "fields": [
-            {
-              "label": "Directory category",
-              "value": "Principal Cast"
-            }
-          ]
-        },
-        {
-          "heading": "PERSONAL INFORMATION",
-          "fields": [
-            {
-              "label": "Position",
-              "value": "Director of Starchaser Armory"
-            },
-            {
-              "label": "Family",
-              "value": "Wife of Felix"
-            },
-            {
-              "label": "Family",
-              "value": "Mother of Rhealline"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Dark red"
-            }
-          ]
-        },
-        {
-          "heading": "AFFILIATIONS",
-          "fields": [
-            {
-              "label": "Organizations",
-              "value": "Starchaser Armory; Starchaser family"
-            }
-          ]
-        }
-      ],
-      "periods": [
-        {
-          "id": "profile",
-          "label": "PROFILE",
-          "description": "Currently indexed information. Additional periods will be added when their publication-specific details are established.",
-          "unlockAfter": [],
-          "fields": []
-        }
-      ],
-      "sections": [
-        {
-          "id": "overview",
-          "title": "Overview",
-          "paragraphs": [
-            "Rhea is a central figure in the Starchaser family and a formidable presence in the company's public-facing leadership. She is Felix's wife and Rhealline's mother."
-          ]
-        },
-        {
-          "id": "background",
-          "title": "Background",
-          "paragraphs": [
-            "Rhea is closely involved in Rhealline's life, including the decision to bring Tokisaki into their household. In her public role, she serves as Director of Starchaser Armory."
-          ]
-        },
-        {
-          "id": "personality",
-          "title": "Personality",
-          "paragraphs": [
-            "Decisive, capable, protective, and self-assured. Rhea balances her responsibilities with a personal investment in the people she considers family."
-          ]
-        },
-        {
-          "id": "details",
-          "title": "Additional information",
-          "facts": [
-            {
-              "label": "Position",
-              "value": "Director of Starchaser Armory"
-            },
-            {
-              "label": "Family",
-              "value": "Wife of Felix"
-            },
-            {
-              "label": "Family",
-              "value": "Mother of Rhealline"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Dark red"
-            }
-          ]
-        }
+      "heading": "PHYSICAL CHARACTERISTICS",
+      "fields": [
+        { "label": "Height", "value": "188 cm" },
+        { "label": "Weight", "value": "N/A" },
+        { "label": "Eye color", "value": "Dark brown" },
+        { "label": "Hair", "value": "N/A" },
+        { "label": "Skin tone", "value": "Slightly tanned" },
+        { "label": "Physique", "value": "N/A" },
+        { "label": "Distinguishing feature", "value": "N/A" }
       ]
     },
     {
-      "id": "marcus",
-      "name": "Marcus",
-      "role": "Principal Cast",
-      "subtitle": "Member of Rhealline's friend group",
-      "firstAppearance": "",
-      "chronologicalDebut": "",
-      "tags": [
-        "PRINCIPAL CAST"
-      ],
-      "portrait": "",
-      "permanentInfo": [
-        {
-          "heading": "CLASSIFICATION",
-          "fields": [
-            {
-              "label": "Directory category",
-              "value": "Principal Cast"
-            }
-          ]
-        },
-        {
-          "heading": "PERSONAL INFORMATION",
-          "fields": [
-            {
-              "label": "Field of study",
-              "value": "Psychology"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Green"
-            }
-          ]
-        }
-      ],
-      "periods": [
-        {
-          "id": "profile",
-          "label": "PROFILE",
-          "description": "Currently indexed information. Additional periods will be added when their publication-specific details are established.",
-          "unlockAfter": [],
-          "fields": []
-        }
-      ],
-      "sections": [
-        {
-          "id": "overview",
-          "title": "Overview",
-          "paragraphs": [
-            "A reserved and protective member of the group, Marcus is someone others can rely on. He is particularly careful behind the wheel and tends to approach situations with consideration."
-          ]
-        },
-        {
-          "id": "background",
-          "title": "Background",
-          "paragraphs": [
-            "Marcus is part of Rhealline's university-era circle of friends. His history with Rain reaches further back, forming an important connection explored in their stories."
-          ]
-        },
-        {
-          "id": "personality",
-          "title": "Personality",
-          "paragraphs": [
-            "Protective, reserved, careful, and dependable. He tends to be measured rather than impulsive."
-          ]
-        },
-        {
-          "id": "details",
-          "title": "Additional information",
-          "facts": [
-            {
-              "label": "Field of study",
-              "value": "Psychology"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Green"
-            }
-          ]
-        }
+      "heading": "FAMILY",
+      "fields": [
+        { "label": "Family", "value": "Starchaser" },
+        { "label": "Spouse", "value": "Rhea Watson-Starchaser" },
+        { "label": "Children", "value": "Rhealline Felicity Starchaser; Tokisaki Hoshino" },
+        { "label": "Parents", "value": "N/A" },
+        { "label": "Siblings", "value": "N/A" }
       ]
     },
     {
-      "id": "ren",
-      "name": "Ren",
-      "role": "Principal Cast",
-      "subtitle": "Member of Rhealline's friend group",
-      "firstAppearance": "",
-      "chronologicalDebut": "",
-      "tags": [
-        "PRINCIPAL CAST"
-      ],
-      "portrait": "",
-      "permanentInfo": [
-        {
-          "heading": "CLASSIFICATION",
-          "fields": [
-            {
-              "label": "Directory category",
-              "value": "Principal Cast"
-            }
-          ]
-        },
-        {
-          "heading": "PERSONAL INFORMATION",
-          "fields": [
-            {
-              "label": "Associated colour",
-              "value": "Orange"
-            }
-          ]
-        }
-      ],
-      "periods": [
-        {
-          "id": "profile",
-          "label": "PROFILE",
-          "description": "Currently indexed information. Additional periods will be added when their publication-specific details are established.",
-          "unlockAfter": [],
-          "fields": []
-        }
-      ],
-      "sections": [
-        {
-          "id": "overview",
-          "title": "Overview",
-          "paragraphs": [
-            "Ren is one of the friends who becomes part of Rhealline's wider social circle during her university years."
-          ]
-        },
-        {
-          "id": "background",
-          "title": "Background",
-          "paragraphs": [
-            "Ren's personal history is explored in a dedicated backstory within the collection. His connection to the wider cast is part of the group's shared story."
-          ]
-        },
-        {
-          "id": "personality",
-          "title": "Personality",
-          "paragraphs": [
-            "Further personality details will be added as his story is developed."
-          ]
-        },
-        {
-          "id": "details",
-          "title": "Additional information",
-          "facts": [
-            {
-              "label": "Associated colour",
-              "value": "Orange"
-            }
-          ]
-        }
+      "heading": "AFFILIATIONS",
+      "fields": [
+        { "label": "Organizations", "value": "Starchaser Industries" },
+        { "label": "Position", "value": "Chief Executive Officer" }
       ]
     },
     {
-      "id": "rain",
-      "name": "Rain",
-      "role": "Principal Cast",
-      "subtitle": "Rally co-driver",
-      "firstAppearance": "",
-      "chronologicalDebut": "",
-      "tags": [
-        "PRINCIPAL CAST"
-      ],
-      "portrait": "",
-      "permanentInfo": [
-        {
-          "heading": "CLASSIFICATION",
-          "fields": [
-            {
-              "label": "Directory category",
-              "value": "Principal Cast"
-            }
-          ]
-        },
-        {
-          "heading": "PERSONAL INFORMATION",
-          "fields": [
-            {
-              "label": "Former name",
-              "value": "Elena Aurelia"
-            },
-            {
-              "label": "Role",
-              "value": "Rally co-driver"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Yellow"
-            }
-          ]
-        }
-      ],
-      "periods": [
-        {
-          "id": "profile",
-          "label": "PROFILE",
-          "description": "Currently indexed information. Additional periods will be added when their publication-specific details are established.",
-          "unlockAfter": [],
-          "fields": []
-        }
-      ],
-      "sections": [
-        {
-          "id": "overview",
-          "title": "Overview",
-          "paragraphs": [
-            "Rain is connected to Marcus through a friendship that predates the main group. Her story explores that history and brings her into the world of competitive rally driving."
-          ]
-        },
-        {
-          "id": "background",
-          "title": "Background",
-          "paragraphs": [
-            "Previously known as Elena Aurelia, Rain becomes Marcus's co-driver in a rally held under torrential-rain conditions. Her story is closely associated with the racing events in the collection."
-          ]
-        },
-        {
-          "id": "personality",
-          "title": "Personality",
-          "paragraphs": [
-            "Her established story places her in a demanding motorsport environment, where trust and coordination with her driver matter. Further personality details will be developed through her dedicated story."
-          ]
-        },
-        {
-          "id": "details",
-          "title": "Additional information",
-          "facts": [
-            {
-              "label": "Former name",
-              "value": "Elena Aurelia"
-            },
-            {
-              "label": "Role",
-              "value": "Rally co-driver"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Yellow"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "darren",
-      "name": "Darren",
-      "role": "Principal Cast",
-      "subtitle": "Software developer and investor",
-      "firstAppearance": "",
-      "chronologicalDebut": "",
-      "tags": [
-        "PRINCIPAL CAST"
-      ],
-      "portrait": "",
-      "permanentInfo": [
-        {
-          "heading": "CLASSIFICATION",
-          "fields": [
-            {
-              "label": "Directory category",
-              "value": "Principal Cast"
-            }
-          ]
-        },
-        {
-          "heading": "PERSONAL INFORMATION",
-          "fields": [
-            {
-              "label": "Occupation",
-              "value": "Lead software developer"
-            },
-            {
-              "label": "Other role",
-              "value": "Top investor"
-            },
-            {
-              "label": "Height",
-              "value": "167 cm"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Royal blue"
-            }
-          ]
-        }
-      ],
-      "periods": [
-        {
-          "id": "profile",
-          "label": "PROFILE",
-          "description": "Currently indexed information. Additional periods will be added when their publication-specific details are established.",
-          "unlockAfter": [],
-          "fields": []
-        }
-      ],
-      "sections": [
-        {
-          "id": "overview",
-          "title": "Overview",
-          "paragraphs": [
-            "Darren is a technically accomplished member of the wider cast, known for his work in software development and his involvement in a growing technology venture."
-          ]
-        },
-        {
-          "id": "background",
-          "title": "Background",
-          "paragraphs": [
-            "Darren is a lead developer and one of the top investors in his company. His personal history is explored in a dedicated backstory."
-          ]
-        },
-        {
-          "id": "personality",
-          "title": "Personality",
-          "paragraphs": [
-            "His established role reflects technical ability, ambition, and a strong involvement in the development of his company. Further details will be expanded in his backstory."
-          ]
-        },
-        {
-          "id": "details",
-          "title": "Additional information",
-          "facts": [
-            {
-              "label": "Occupation",
-              "value": "Lead software developer"
-            },
-            {
-              "label": "Other role",
-              "value": "Top investor"
-            },
-            {
-              "label": "Height",
-              "value": "167 cm"
-            },
-            {
-              "label": "Associated colour",
-              "value": "Royal blue"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "julie",
-      "name": "Julie",
-      "role": "Principal Cast",
-      "subtitle": "Member of the wider cast",
-      "firstAppearance": "",
-      "chronologicalDebut": "",
-      "tags": [
-        "PRINCIPAL CAST"
-      ],
-      "portrait": "",
-      "permanentInfo": [
-        {
-          "heading": "CLASSIFICATION",
-          "fields": [
-            {
-              "label": "Directory category",
-              "value": "Principal Cast"
-            }
-          ]
-        },
-        {
-          "heading": "PERSONAL INFORMATION",
-          "fields": [
-            {
-              "label": "Associated colour",
-              "value": "Bright red"
-            },
-            {
-              "label": "Height",
-              "value": "165 cm (tentative)"
-            }
-          ]
-        },
-        {
-          "heading": "AFFILIATIONS",
-          "fields": [
-            {
-              "label": "Organizations",
-              "value": "Hoshino Cafe"
-            }
-          ]
-        }
-      ],
-      "periods": [
-        {
-          "id": "profile",
-          "label": "PROFILE",
-          "description": "Currently indexed information. Additional periods will be added when their publication-specific details are established.",
-          "unlockAfter": [],
-          "fields": []
-        }
-      ],
-      "sections": [
-        {
-          "id": "overview",
-          "title": "Overview",
-          "paragraphs": [
-            "Julie is part of the wider group of characters whose individual histories add to the world surrounding Rhealline."
-          ]
-        },
-        {
-          "id": "background",
-          "title": "Background",
-          "paragraphs": [
-            "Julie's personal history is explored in a dedicated backstory. She is also connected to the Hoshino Cafe setting."
-          ]
-        },
-        {
-          "id": "personality",
-          "title": "Personality",
-          "paragraphs": [
-            "Further personality details will be added as her dedicated story is developed."
-          ]
-        },
-        {
-          "id": "details",
-          "title": "Additional information",
-          "facts": [
-            {
-              "label": "Associated colour",
-              "value": "Bright red"
-            },
-            {
-              "label": "Height",
-              "value": "165 cm (tentative)"
-            }
-          ]
-        }
+      "heading": "OTHER DETAILS",
+      "fields": [
+        { "label": "Languages", "value": "N/A" },
+        { "label": "Socioeconomic background", "value": "N/A" }
       ]
     }
+  ],
+"periods": [
+  {
+    "id": "current-profile",
+    "label": "CURRENT PROFILE",
+    "description": "Currently available character information.",
+    "unlockAfter": [],
+    "fields": []
+  }
+],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "paragraphs": [
+        "Felix Starchaser is a Harunian businessman and the Chief Executive Officer of Starchaser Industries. He is married to Rhea Watson-Starchaser and is Rhealline's father."
+      ]
+    },
+    {
+      "id": "appearance",
+      "title": "Appearance",
+      "paragraphs": [
+        "Felix is 188 cm tall, with dark brown eyes and slightly tanned skin."
+      ],
+      "facts": [
+        { "label": "Height", "value": "188 cm" },
+        { "label": "Eyes", "value": "Dark brown" },
+        { "label": "Skin", "value": "Slightly tanned" }
+      ]
+    },
+    {
+      "id": "personality",
+      "title": "Personality",
+      "paragraphs": [
+        "Felix is affectionate and playful, with an occasionally eccentric side. He can be lighthearted in ordinary situations but becomes serious when circumstances demand it. He encourages independent thinking and discovery rather than always providing direct answers."
+      ]
+    },
+    {
+      "id": "background",
+      "title": "Background",
+      "paragraphs": [
+        "Felix is a member of the Starchaser family and leads Starchaser Industries as its Chief Executive Officer."
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "paragraphs": [
+        "N/A"
+      ]
+    },
+    {
+      "id": "interests",
+      "title": "Skills and interests",
+      "paragraphs": [
+        "N/A"
+      ]
+    }
+  ]
+},
+{
+  "id": "rhea",
+  "name": "Rhea Watson-Starchaser",
+  "role": "Supporting Character",
+  "firstAppearance": "Rhealline",
+  "chronologicalDebut": "Rhealline",
+  "tags": [
+    "BELLWEATHERIAN",
+    "FEMALE",
+    "STARCHASER INDUSTRIES"
+  ],
+  "portrait": "",
+  "permanentInfo": [
+    {
+      "heading": "PERSONAL DETAILS",
+      "fields": [
+        { "label": "Full name", "value": "Rhea Watson-Starchaser" },
+        { "label": "Date of birth", "value": "N/A" },
+        { "label": "Gender", "value": "Female" },
+        { "label": "Nationality", "value": "Bellweatherian" },
+        { "label": "Country of origin", "value": "Bellweather" }
+      ]
+    },
+    {
+      "heading": "PHYSICAL CHARACTERISTICS",
+      "fields": [
+        { "label": "Height", "value": "170 cm" },
+        { "label": "Weight", "value": "N/A" },
+        { "label": "Eye color", "value": "Dark red" },
+        { "label": "Hair", "value": "N/A" },
+        { "label": "Skin tone", "value": "Fair" },
+        { "label": "Physique", "value": "Fit; feminine build" },
+        { "label": "Distinguishing feature", "value": "N/A" }
+      ]
+    },
+    {
+      "heading": "FAMILY",
+      "fields": [
+        { "label": "Family", "value": "Watson-Starchaser" },
+        { "label": "Spouse", "value": "Felix Starchaser" },
+        { "label": "Children", "value": "Rhealline Felicity Starchaser; Tokisaki Hoshino" },
+        { "label": "Parents", "value": "N/A" },
+        { "label": "Siblings", "value": "N/A" }
+      ]
+    },
+    {
+      "heading": "AFFILIATIONS",
+      "fields": [
+        { "label": "Organizations", "value": "Starchaser Industries" }
+      ]
+    },
+    {
+      "heading": "OTHER DETAILS",
+      "fields": [
+        { "label": "Languages", "value": "N/A" },
+        { "label": "Socioeconomic background", "value": "N/A" }
+      ]
+    }
+  ],
+"periods": [
+  {
+    "id": "current-profile",
+    "label": "CURRENT PROFILE",
+    "description": "Currently available character information.",
+    "unlockAfter": [],
+    "fields": []
+  }
+],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "paragraphs": [
+        "Rhea Watson-Starchaser is a Bellweatherian supporting character in the Starchaser series. She is married to Felix Starchaser and is part of the Starchaser family."
+      ]
+    },
+    {
+      "id": "appearance",
+      "title": "Appearance",
+      "paragraphs": [
+        "Rhea has a fit, feminine physique, fair skin, and dark red eyes."
+      ],
+      "facts": [
+        { "label": "Height", "value": "170 cm" },
+        { "label": "Eyes", "value": "Dark red" },
+        { "label": "Skin", "value": "Fair" },
+        { "label": "Physique", "value": "Fit; feminine build" }
+      ]
+    },
+    {
+      "id": "personality",
+      "title": "Personality",
+      "paragraphs": [
+        "Rhea is confident, composed, and capable. Her characterization draws inspiration from Ada Wong, combining elegance with a dangerous and formidable presence."
+      ]
+    },
+    {
+      "id": "background",
+      "title": "Background",
+      "paragraphs": [
+        "Originally from Bellweather, Rhea was a college student and journalist who opposed media censorship and the manipulation of information. She later became involved with Felix Starchaser and the direction of Starchaser Industries."
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "paragraphs": [
+        "N/A"
+      ]
+    },
+    {
+      "id": "interests",
+      "title": "Skills and interests",
+      "paragraphs": [
+        "N/A"
+      ]
+    }
+  ]
+},
+{
+  "id": "marcus",
+  "name": "Marcus Augusta",
+  "role": "Supporting Character",
+  "firstAppearance": "Rhealline",
+  "chronologicalDebut": "Rhealline",
+  "tags": [
+    "MONTELUCIAN",
+    "MALE",
+    "STARFORGER UNIVERSITY"
+  ],
+  "portrait": "",
+  "permanentInfo": [
+    {
+      "heading": "PERSONAL DETAILS",
+      "fields": [
+        { "label": "Full name", "value": "Marcus Augusta" },
+        { "label": "Date of birth", "value": "N/A" },
+        { "label": "Gender", "value": "Male" },
+        { "label": "Nationality", "value": "Montelucian" },
+        { "label": "Country of origin", "value": "Monteluce" }
+      ]
+    },
+    {
+      "heading": "PHYSICAL CHARACTERISTICS",
+      "fields": [
+        { "label": "Height", "value": "184 cm" },
+        { "label": "Weight", "value": "N/A" },
+        { "label": "Eye color", "value": "Dark orange" },
+        { "label": "Hair", "value": "N/A" },
+        { "label": "Skin tone", "value": "Slightly dark" },
+        { "label": "Physique", "value": "Moderately muscular; practical build" },
+        { "label": "Distinguishing feature", "value": "N/A" }
+      ]
+    },
+    {
+      "heading": "FAMILY",
+      "fields": [
+        { "label": "Family", "value": "Augusta" },
+        { "label": "Parents", "value": "N/A" },
+        { "label": "Siblings", "value": "N/A" }
+      ]
+    },
+    {
+      "heading": "AFFILIATIONS",
+      "fields": [
+        { "label": "Organizations", "value": "N/A" }
+      ]
+    },
+    {
+      "heading": "OTHER DETAILS",
+      "fields": [
+        { "label": "Languages", "value": "N/A" },
+        { "label": "Socioeconomic background", "value": "N/A" }
+      ]
+    }
+  ],
+"periods": [
+  {
+    "id": "current-profile",
+    "label": "CURRENT PROFILE",
+    "description": "Currently available character information.",
+    "unlockAfter": [],
+    "fields": []
+  }
+],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "paragraphs": [
+        "Marcus Augusta is a Montelucian supporting character in the Starchaser series. He is part of Rhealline's circle of friends."
+      ]
+    },
+    {
+      "id": "appearance",
+      "title": "Appearance",
+      "paragraphs": [
+        "Marcus has a moderately muscular build, slightly dark skin, and dark orange eyes. His physique reflects practical strength rather than an exaggerated muscular appearance."
+      ],
+      "facts": [
+        { "label": "Height", "value": "184 cm" },
+        { "label": "Eyes", "value": "Dark orange" },
+        { "label": "Skin", "value": "Slightly dark" },
+        { "label": "Physique", "value": "Moderately muscular" }
+      ]
+    },
+    {
+      "id": "personality",
+      "title": "Personality",
+      "paragraphs": [
+        "N/A"
+      ]
+    },
+    {
+      "id": "background",
+      "title": "Background",
+      "paragraphs": [
+        "Marcus is from Monteluce, a country inspired by Northern Italy."
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "paragraphs": [
+        "N/A"
+      ]
+    },
+    {
+      "id": "interests",
+      "title": "Skills and interests",
+      "paragraphs": [
+        "N/A"
+      ]
+    }
+  ]
+}
   ]
 }

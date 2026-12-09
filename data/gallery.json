@@ -1,0 +1,40 @@
+{
+    "categories": [
+        {
+            "id": "locations",
+            "title": "Locations",
+            "description": "Apartments, rooms, campuses, and places from the stories."
+        },
+        {
+            "id": "characters",
+            "title": "Characters",
+            "description": "Character concepts, designs, outfits, and visual studies."
+        },
+        {
+            "id": "vehicles-tech",
+            "title": "Vehicles & Technology",
+            "description": "Cars, equipment, machines, and inventions."
+        },
+        {
+            "id": "worldbuilding",
+            "title": "Worldbuilding",
+            "description": "Cities, facilities, architecture, and environments."
+        },
+        {
+            "id": "concept-art",
+            "title": "Concept Art",
+            "description": "Early sketches, experiments, and visual development."
+        }
+    ],
+    "items": [
+    {
+        "title": "Rhealline's Apartment",
+        "category": "locations",
+        "image": "images/locations/RheallineApartment.png",
+        "alt": "A photo collage of Rhealline's apartment.",
+        "description": "Rhealline's apartment in the Stellar Apartments, months after Tokisaki had settled in."
+    }
+
+
+    ]
+}

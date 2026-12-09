@@ -1,4 +1,3 @@
-
 [
     {
         "id": "rhealline",
@@ -7,35 +6,68 @@
         "order": 1,
         "page": "books/rhealline.html",
         "cover": "",
+        "status": "available",
+        "releaseStatus": "work-in-progress",
+        "lastUpdated": "2026-12-09",
         "featured": true,
         "synopsis": "Follow the journey of Rhealline, a young Psychology freshman, as she navigates the complexities of her world.",
         "chapters": [
-    {
-        "title": "People Are Strange",
-        "file": "content/rhealline/prologue.md",
-        "type": "prologue"
-    },
-        {
-        "title": "A New Semester",
-        "file": "content/rhealline/chapter-01.md",
-        "type": "chapter"
-    },
-    {
-        "title": "A New Home",
-        "file": "content/rhealline/chapter-02.md",
-        "type": "chapter"
-    },
-    {
-        "title": "Start Game",
-        "file": "content/rhealline/chapter-03.md",
-        "type": "chapter"
-    },
-    {
-        "title": "First Impressions",
-        "file": "content/rhealline/chapter-04.md",
-        "type": "chapter"
-    }
-]
+            {
+                "title": "People Are Strange",
+                "file": "content/rhealline/prologue.md",
+                "type": "prologue"
+            },
+            {
+                "title": "A New Semester",
+                "file": "content/rhealline/chapter-01.md",
+                "type": "chapter"
+            },
+            {
+                "title": "A New Home",
+                "file": "content/rhealline/chapter-02.md",
+                "type": "chapter"
+            },
+            {
+                "title": "Start Game",
+                "file": "content/rhealline/chapter-03.md",
+                "type": "chapter"
+            },
+            {
+                "title": "First Impressions",
+                "file": "content/rhealline/chapter-04.md",
+                "type": "chapter"
+            },
+            {
+                "title": "A Familiar Face",
+                "file": "content/rhealline/chapter-05.md",
+                "type": "chapter"
+            },
+            {
+                "title": "A Family Visit",
+                "file": "content/rhealline/chapter-06.md",
+                "type": "chapter"
+            },
+            {
+                "title": "Saturday Morning",
+                "file": "content/rhealline/chapter-07.md",
+                "type": "chapter"
+            },
+            {
+                "title": "Familiar Stangers",
+                "file": "content/rhealline/chapter-08.md",
+                "type": "chapter"
+            },
+            {
+                "title": "Subpar Engineering",
+                "file": "content/rhealline/chapter-09.md",
+                "type": "chapter"
+            },
+            {
+                "title": "Questions Without Answers",
+                "file": "content/rhealline/chapter-10.md",
+                "type": "chapter"
+            }
+        ]
     },
     {
         "id": "combat-collections",
@@ -44,18 +76,11 @@
         "order": 2,
         "page": "books/combat-collections.html",
         "cover": "",
-        "featured": true,
+        "featured": false,
         "synopsis": "A collection of stories that made Rhealline realize the ordinary world around her is not so safe.",
-        "chapters": [
-    {
-        "title": "Chapter One",
-        "file": "content/combat-collections/chapter-01.md"
-    },
-    {
-        "title": "Chapter Two",
-        "file": "content/combat-collections/chapter-02.md"
-    }
-]
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "drop",
@@ -64,18 +89,11 @@
         "order": 3,
         "page": "books/drop.html",
         "cover": "",
-        "featured": true,
+        "featured": false,
         "synopsis": "If given the chance, would you drop everything and run?",
-        "chapters": [
-    {
-        "title": "Chapter One",
-        "file": "content/drop/chapter-01.md"
-    },
-    {
-        "title": "Chapter Two",
-        "file": "content/drop/chapter-02.md"
-    }
-]
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "01100100",
@@ -86,7 +104,9 @@
         "cover": "",
         "featured": false,
         "synopsis": "Everything in the universe can be defined by zeroes and ones, or so it seemed.",
-        "chapters": []
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "princess-9mm",
@@ -97,7 +117,9 @@
         "cover": "",
         "featured": false,
         "synopsis": "Not all candies are truly sweet.",
-        "chapters": []
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "a-great-day-for-rain",
@@ -108,7 +130,9 @@
         "cover": "",
         "featured": false,
         "synopsis": "Another day, another mourning.",
-        "chapters": []
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "starchaser",
@@ -119,7 +143,9 @@
         "cover": "",
         "featured": false,
         "synopsis": "Where it all began.",
-        "chapters": []
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "starchaser-2",
@@ -130,7 +156,9 @@
         "cover": "",
         "featured": false,
         "synopsis": "Where it all changed.",
-        "chapters": []
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "race-day",
@@ -141,7 +169,9 @@
         "cover": "",
         "featured": false,
         "synopsis": "Everything hits you at 300km/h.",
-        "chapters": []
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "contract",
@@ -152,7 +182,9 @@
         "cover": "",
         "featured": false,
         "synopsis": "A binding agreement with consequences.",
-        "chapters": []
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "kurohana",
@@ -163,7 +195,9 @@
         "cover": "",
         "featured": false,
         "synopsis": "Two sides of the same coin.",
-        "chapters": []
+        "chapters": [],
+        "status": "unavailable",
+        "lastUpdated": ""
     },
     {
         "id": "you-shouldnt-be-reading-this",
@@ -175,6 +209,7 @@
         "featured": false,
         "synopsis": " ",
         "chapters": [],
-        "lockedUntilAllComplete": true
+        "lockedUntilAllComplete": true,
+        "status": "unavailable"
     }
 ]
