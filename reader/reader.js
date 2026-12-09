@@ -69,6 +69,29 @@ async function loadPublicationData() {
         throw new Error("The requested publication could not be found.");
     }
 
+    // Do not reveal titles or contents of publications that have not been released.
+    if (selectedBook.status !== "available") {
+        throw new Error("This publication is not currently available.");
+    }
+
+    if (selectedBook.lockedUntilAllComplete) {
+        const completed = (() => {
+            try {
+                const saved = JSON.parse(localStorage.getItem(completionKey));
+                return Array.isArray(saved) ? saved : [];
+            } catch {
+                return [];
+            }
+        })();
+
+        const otherBooks = publications.filter(item => item.id !== selectedBook.id);
+        const allOthersComplete = otherBooks.every(item => completed.includes(item.id));
+
+        if (!allOthersComplete) {
+            throw new Error("This publication is not currently available.");
+        }
+    }
+
     book = selectedBook;
 
     if (!Array.isArray(book.chapters)) {
@@ -115,15 +138,22 @@ function getProgress() {
     }
 }
 
-function saveProgress() {
+function saveProgress(updateLastRead = false) {
     if (!book || book.chapters.length === 0) return;
 
     const progress = getProgress();
+    const previous = progress[book.id] || {};
+    const chapter = book.chapters[currentChapter];
 
     progress[book.id] = {
+        ...previous,
         chapter: currentChapter,
+        chapterTitle: chapter?.title || "",
+        chapterLabel: getChapterLabel(currentChapter),
         scroll: window.scrollY,
-        lastRead: new Date().toISOString()
+        lastRead: updateLastRead || !previous.lastRead
+            ? new Date().toISOString()
+            : previous.lastRead
     };
 
     localStorage.setItem(progressKey, JSON.stringify(progress));
@@ -145,6 +175,51 @@ function restoreProgress() {
     }
 
     return 0;
+}
+
+
+/* --------------------------------
+   MARKDOWN RENDERING
+-------------------------------- */
+
+function renderMarkdownChapter(markdown, markdownUrl) {
+    const rendered = marked.parse(markdown);
+    const parsed = new DOMParser().parseFromString(rendered, "text/html");
+
+    parsed.querySelectorAll(".chapter-content img, img").forEach(image => {
+        const source = image.getAttribute("src");
+
+        if (source && !/^(?:[a-z]+:|\/\/|#|data:)/i.test(source)) {
+            image.src = new URL(source, markdownUrl).href;
+        }
+
+        image.loading = "lazy";
+        image.decoding = "async";
+
+        const caption = image.getAttribute("title");
+        const figure = document.createElement("figure");
+        figure.className = "chapter-image";
+
+        const parent = image.parentElement;
+        if (parent && parent.tagName === "P" && parent.childElementCount === 1) {
+            parent.replaceWith(figure);
+        } else {
+            image.replaceWith(figure);
+        }
+
+        figure.appendChild(image);
+
+        if (caption) {
+            const figcaption = document.createElement("figcaption");
+            figcaption.textContent = caption;
+            figure.appendChild(figcaption);
+        }
+    });
+
+    chapterContent.innerHTML = "";
+    while (parsed.body.firstChild) {
+        chapterContent.appendChild(parsed.body.firstChild);
+    }
 }
 
 
@@ -190,7 +265,7 @@ async function loadChapter(index, restoreScroll = 0) {
         if (loadToken !== chapterLoadToken) return;
 
         if (window.marked) {
-            chapterContent.innerHTML = marked.parse(markdown);
+            renderMarkdownChapter(markdown, chapterUrl);
         } else {
             chapterContent.textContent = markdown;
         }
@@ -226,7 +301,7 @@ async function loadChapter(index, restoreScroll = 0) {
         behavior: "auto"
     });
 
-    saveProgress();
+    saveProgress(true);
 }
 
 
@@ -332,15 +407,14 @@ function renderCompletionButton() {
     if (!book || book.chapters.length === 0) return;
 
     const completed = getCompletedBooks().includes(book.id);
-    const isLastChapter =
-        currentChapter === book.chapters.length - 1;
+    const currentType = (book.chapters[currentChapter]?.type || "chapter").toLowerCase();
 
-    if (!isLastChapter) return;
+    if (currentType !== "epilogue") return;
 
     if (completed) {
         const message = document.createElement("p");
         message.className = "completion-message";
-        message.textContent = "You have marked this book as finished.";
+        message.textContent = "You have marked this book as read.";
 
         const undo = document.createElement("button");
         undo.className = "reset-button";
@@ -365,7 +439,7 @@ function renderCompletionButton() {
 
     const button = document.createElement("button");
     button.className = "completion-button";
-    button.textContent = "Mark book as finished";
+    button.textContent = "Mark book as read";
 
     button.addEventListener("click", () => {
         const completedBooks = getCompletedBooks();
@@ -605,6 +679,11 @@ $("appearanceButton").addEventListener("click", () => {
     openPanel(appearancePanel);
 });
 
+$("openGalleryButton").addEventListener("click", () => {
+    saveProgress();
+    window.location.href = "../gallery/index.html";
+});
+
 document.querySelectorAll("[data-close]").forEach(button => {
     button.addEventListener("click", () => {
         $(button.dataset.close).hidden = true;
@@ -622,7 +701,11 @@ $("exitReaderButton").addEventListener("click", () => {
 });
 
 $("feedbackButton").addEventListener("click", () => {
-    alert("Your Feedback / Questions form link will be added here.");
+    window.open(
+        "https://forms.gle/CD9HVNZaxgQsKit28",
+        "_blank",
+        "noopener,noreferrer"
+    );
 });
 
 
@@ -787,6 +870,48 @@ window.addEventListener("scroll", () => {
 });
 
 window.addEventListener("beforeunload", saveProgress);
+
+
+/* --------------------------------
+   READER ERROR / ACCESS SCREEN
+-------------------------------- */
+
+function showReaderError(error) {
+    document.title = "Publication Unavailable — Starchaser Archives";
+    $("bookTitle").textContent = "Starchaser Archives";
+    chapterTitle.textContent = "";
+    chapterContent.innerHTML = "";
+    $("chapterEnd").innerHTML = "";
+
+    const notice = document.createElement("section");
+    notice.className = "reader-unavailable";
+
+    const label = document.createElement("p");
+    label.className = "reader-unavailable-label";
+    label.textContent = "STARCHASER ARCHIVES";
+
+    const heading = document.createElement("h2");
+    heading.textContent = "Publication unavailable";
+
+    const explanation = document.createElement("p");
+    explanation.textContent = error?.message || "This publication is not currently available.";
+
+    const returnLink = document.createElement("a");
+    returnLink.className = "reader-unavailable-link";
+    returnLink.href = "../books/index.html";
+    returnLink.textContent = "Return to publications";
+
+    notice.append(label, heading, explanation, returnLink);
+    chapterContent.appendChild(notice);
+
+    $("previousChapter").disabled = true;
+    $("nextChapter").disabled = true;
+    $("chapterIndicator").textContent = "Not available";
+    $("progressText").textContent = "No chapters available";
+    $("progressBar").style.width = "0%";
+    chapterList.innerHTML = "";
+    $("toolbarContext").hidden = true;
+}
 
 
 /* --------------------------------

@@ -521,3 +521,31 @@ body.controls-hidden .reader-controls {
         font-size: 21px;
     }
 }
+
+
+/* MARKDOWN IMAGES */
+
+.chapter-content .chapter-image {
+    width: 100%;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.chapter-content .chapter-image img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 78vh;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.chapter-content .chapter-image figcaption {
+    margin-top: 9px;
+    color: var(--reader-muted, #77717f);
+    font-size: 0.82em;
+    line-height: 1.5;
+    text-align: center;
+}
