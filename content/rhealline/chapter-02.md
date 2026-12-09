@@ -10,7 +10,7 @@ I stood in the living room for a moment, listening to the silence that followed.
 
 I was alone.
 
-It was strange knowing that this place was supposed to be my home now. I had only arrived yesterday, and most of the things around me still felt unfamiliar. Even the furniture seemed carefully arranged, as though moving anything would somehow disturb the person who had put it there.
+It was strange knowing that this place was supposed to be my home now. I had only arrived yesterday, and most of the things around me still felt unfamiliar. The apartment was so quiet that I could hear the air-conditioning from the hallway. Even the furniture seemed carefully arranged, as though moving anything would somehow disturb the person who had put it there.
 
 I looked toward the entrance.
 
@@ -26,7 +26,7 @@ She wasn't particularly expressive, but she had still taken the time to leave me
 
 I placed the note back on the table and opened the refrigerator.
 
-There was a container of food waiting inside. I heated it up, found a plate, and sat down to eat.
+There was a wrapped sandwich waiting inside. I heated it briefly and sat down to eat.
 
 The apartment was much bigger than anywhere I had stayed before. The living room and kitchen shared one open space, and the windows stretched from the floor almost to the ceiling. From the dining table, I could see buildings across the district and the traffic moving along the roads below.
 
@@ -42,7 +42,7 @@ I had already unpacked most of my things, and my bedroom was still mostly empty.
 
 For now, I wanted to explore.
 
-I started with the living room. There was a large television mounted on the wall, a sofa facing it, and a few shelves containing books and other things. I recognized some of the game consoles from their advertisements, although I hadn't used all of them before.
+I started with the living room. There was a large television mounted on the wall, a sofa facing it, and a few shelves holding books and game consoles. I recognized some of the consoles from their advertisements, although I had never used most of them.
 
 Rhealline seemed to enjoy playing games.
 
@@ -52,7 +52,7 @@ She was quiet most of the time, and I hadn't seen her become particularly excite
 
 I walked toward the television and examined the devices beneath it.
 
-There were several controllers arranged neatly on a shelf. I never had one of these before. Seeing all of these expensive stuff in one apartment space blows my mind. I picked one up, then placed it back exactly where I found it.
+Several controllers were arranged neatly on a shelf. I had never owned one of these before. Seeing so many expensive things in one apartment still felt strange. I picked up a controller, then placed it back exactly where I had found it.
 
 I didn't want to accidentally break anything.
 
@@ -70,7 +70,7 @@ A moment passed.
 
 Nothing.
 
-I can't remember the name of the voice in the ceiling.
+I couldn't remember the name of the voice that answered through the apartment speakers.
 
 It was something short. An acronym, perhaps?
 
@@ -144,7 +144,7 @@ A few moments of silence passed by.
 
 "Well, are you going to tell me?"
 
-SAM reminds me of how concise Rhealline's replies usually go. 
+SAM reminded me of how concise Rhealline's replies usually were.
 
 "Would you like me to display her most recently played games?"
 
@@ -274,7 +274,7 @@ It was nice having someone to ask.
 
 I knew SAM was a household assistant, not a person. Rhealline had explained that much. Still, speaking to it made the apartment feel less empty.
 
-Wait. How did it use the laptop? You know what? That's probably the new Starchaser technology they keep talking about. Everything in Hoshikawa is new to a Kurogane girl like me.
+Wait. How did it use the laptop? I had no idea. Maybe that was just how Starchaser technology worked. Everything in Hoshikawa was new to a Kurogane girl like me.
 
 I wondered whether Rhealline talked to it often.
 
@@ -504,7 +504,7 @@ I took off the note, revealing the Starchaser brand on the box.
 
 *Starchaser Nova Series 26-Delta*
 
-I opened the box, and a brand new phone appears.
+I opened the box. Inside was a brand-new phone.
 
 "SAM?"
 
@@ -522,7 +522,7 @@ I opened the box, and a brand new phone appears.
 
 "You might be referring to Mister Ren Starchaser, who previously went by Ren Hoshino. He is Felix's father and the founder of Starchaser Industries."
 
-I kind of wanted to ask more questions but I wanted to go to sleep after the confusing family history.
+I wanted to ask more questions, but the family history was already confusing enough. I decided to leave it for another day.
 
 "You know what, SAM? Good night."
 
@@ -534,4 +534,4 @@ Then I turned off the light.
 
 Tomorrow, I would have more things to learn.
 
-For now, that was enough. I'm not complaining that a rich family has adopted me, and saved me from that life in Kurogane.
+For now, that was enough. I wasn't about to complain. A rich family had adopted me and saved me from the life I had known in Kurogane.

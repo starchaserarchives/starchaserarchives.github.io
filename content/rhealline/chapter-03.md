@@ -4,7 +4,7 @@
 
 I had never been particularly good at making decisions.
 
-This could potentially define my future.
+This decision could affect the next few years of my life.
 
 That was why Miss Rhea and I had spent most of the morning discussing my university enrollment.
 
@@ -168,7 +168,7 @@ The title appeared on a large screen above two enclosed stations. The game seeme
 
 "Sure!"
 
-She drew her arcade credit card and tapped it against the scanner. She must be a regular if she has one of those membership cards.
+She drew her arcade credit card and tapped it against the scanner. She must have been a regular if she had one of those membership cards.
 
 The game began with a short introduction. I picked up the light gun and aimed at the screen.
 
@@ -306,7 +306,7 @@ He looked at me.
 
 "Didn't you barely hit anything earlier?"
 
-"A-," I was about to go off on him but he's right.
+I opened my mouth to argue, then stopped. He was right.
 
 Rhealline looked away, but I could tell she was amused.
 

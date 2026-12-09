@@ -12,7 +12,7 @@ And yet, they seem to enjoy being around one another.
 
 I used to wonder why.
 
-I sat with my friends at a table near the university courtyard, listening to their conversation while the afternoon sun filtered through the trees. Darren was in the middle of explaining something about a game he had been developing. His hands moved almost as much as his mouth, and he seemed to grow more enthusiastic with every sentence.
+I sat with my friends at a table near the university courtyard, listening to their conversation while the afternoon sun filtered through the trees. The leaves shifted above us whenever the breeze came through, and the courtyard smelled faintly of coffee from the kiosk nearby. Darren was in the middle of explaining something about a game he had been developing. His hands moved almost as much as his mouth, and he seemed to grow more enthusiastic with every sentence.
 
 Marcus listened quietly, occasionally asking a question. He had a habit of looking directly at whoever was speaking, as though he wanted to make sure he understood every word. Julie, meanwhile, had already lost interest in Darren's explanation and was busy trying to convince Tokisaki to join her at an upcoming campus event.
 
@@ -228,4 +228,4 @@ But the words never came.
 
 The last thing I saw was her running toward me.
 
-Then everything went dark.
+Then everything... went dark.

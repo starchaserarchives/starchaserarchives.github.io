@@ -16,7 +16,7 @@ Rhealline was already waiting near the entrance.
 
 I checked that I had everything, then joined her.
 
-We left the apartment together. The morning was bright, and the streets were already busy with students and commuters. I walked beside Rhealline, occasionally glancing at the buildings along the road.
+We left the apartment together. The morning was bright, though the air still held a little of the previous night's dampness. The streets were already busy with students and commuters. I walked beside Rhealline, occasionally glancing at the buildings along the road.
 
 "Do you know where my building is?" I asked.
 
@@ -144,7 +144,7 @@ The girl folded her arms.
 
 I lowered my eyes to the paper in my hand.
 
-I hadn't expected anyone to be particularly welcoming, but I also hadn't expected a simple question to become so uncomfortable.
+I hadn't expected everyone to be welcoming, but I also hadn't expected a simple question to become so uncomfortable.
 
 "I'll find it myself," I said.
 

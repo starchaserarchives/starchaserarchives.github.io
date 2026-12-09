@@ -4,7 +4,7 @@
 
 My alarm rang at six thirty in the morning.
 
-I reached over, silenced it, and remained in bed for another few seconds. The room was quiet, aside from the faint hum of the air-conditioning and the distant sound of traffic outside my window.
+I reached over to silence it and remained in bed for another few seconds. The room was quiet, aside from the faint hum of the air-conditioning.
 
 It was the first day of the semester.
 
@@ -20,7 +20,7 @@ My bag was already packed. My schedule was saved on my phone, and the documents 
 
 The kitchen and living room occupied one open space. Morning light came through the floor-to-ceiling windows, illuminating the otherwise simple interior. I had chosen not to fill the apartment with unnecessary furniture. There was a dining table, a sofa, a television, and a few shelves. Most of the space remained open.
 
-I prepared breakfast and ate at the dining table while reviewing my schedule.
+I made a sandwich and ate at the dining table while reviewing my schedule.
 
 My first class was in the College of Arts and Humanities. There would be an orientation for new students, followed by an introductory lecture. Nothing particularly complicated.
 
@@ -98,7 +98,7 @@ I had the entire apartment to myself.
 
 It was convenient, but sometimes I wondered what it would be like to have someone else around.
 
-I dismissed the thought and went to prepare dinner.
+I dismissed the thought and went to make something simple for dinner.
 
 A few days later, I received a message while reviewing lecture notes at my desk.
 
@@ -169,7 +169,7 @@ Rhea seemed relieved. "That's what I thought."
 
 She stepped inside, and Tokisaki followed. I closed the door behind them.
 
-Rhea stood between the living room and kitchen,looking around, taking in the open space and the large windows. Tokisaki stayed in the hallway with her bag and suitcase while I walked toward Mom by the windows.
+Rhea stood between the living room and kitchen, looking around at the open space and the large windows. Tokisaki stayed in the hallway with her bag and suitcase while I walked toward Mom by the windows.
 
 "You haven't changed much," she remarked.
 
@@ -275,41 +275,41 @@ Tokisaki looked toward the ceiling.
 
 "Do you have a phone?"
 
-"I do. Why do you ask?" She showed me an old phone from 3 years ago.
+"I do. Why do you ask?" She showed me an old phone from three years ago.
 
 It was heavily damaged. Cracks in the tempered glass, worn-out silicone case, and scratches in the chassis.
 
 "It still works, just takes a few moments to open apps."
 
-That won't cut it. Hoshikawa residents boast the latest trends. She would feel out of place in her first day of school.
+That wouldn't do. Hoshikawa residents tended to have the latest devices. She would feel out of place on her first day of school.
 
 I brushed off the idea and showed her the television, the game consoles, and the other entertainment equipment in the living room.
 
 She seemed amused, probably excited to use them.
 
-I point toward the door to the right of the television.
+I pointed toward the door to the right of the television.
 
 "That's the laundry room. The door inside that is the bathroom."
 
 She nodded.
 
-I turned around to introduce the kitchen. It was relatively empty so I only showed the microwave, dishwasher, and the contents of the refrigerator.
+I showed her the kitchen next. It was almost empty. There was a microwave, a dishwasher, and little else on the counters. The refrigerator held only a few things, most of them ingredients I used for simple meals.
 
 I finally showed her my room.
 
-Black walls, black wardrobe, black L-shaped desk, black chair, black shelf, black computer. There's a bit of purple highlights, though.
+Most of the furniture was black: the wardrobe, the L-shaped desk, the chair, the shelves, and the computer setup. Purple accents broke up the darker colors here and there.
 
 She seemed amazed about everything I had in my room.
 
 "That's an amazing computer! How many screens do you have there?"
 
-"Three. The main display is a 34-inch 360hz 21:9 ultrawide monitor, the one on top is a 24-inch 360hz 16:9 monitor, and the bottom screen is a custom 12-inch display for diagnostics and other information."
+"Three. The main display is a thirty-four-inch ultrawide. The one above it is twenty-four inches, and the small one below is for diagnostics and other information."
 
 "That's probably the most I've heard you speak."
 
 She seemed particularly interested in the gaming laptop on my desk.
 
-"That's my school laptop. I have a spare one that I can lend to you." I turned 
+"That's my school laptop. I have a spare one I can lend you." I turned toward the desk and opened a drawer.
 
 "Really?"
 
@@ -317,7 +317,7 @@ She seemed particularly interested in the gaming laptop on my desk.
 
 "Okay!"
 
-I opened a drawer in the desk, revealing an unopened box. It was my father's gift for my birthday last month. A Starchaser Comet C26 R1 laptop, capable for demanding tasks at a slim profile.
+I opened a drawer in the desk, revealing an unopened box. It was my father's gift for my birthday last month. It was a Starchaser Comet C26 R1, a slim laptop capable of handling demanding tasks.
 
 "Wait, isn't this brand new?"
 
@@ -341,13 +341,13 @@ I helped her set up a new gaming profile, explained how to download games and wh
 
 "Why do most games have a price?"
 
-"Like most products, they cost time and money to make. I'll connect your profile to my bank account so you can buy the ones you really want, not that you would buy the entire store anyway. Just treat it as our money for other expenses too."
+"Like most products, games take time and money to make. I can connect your profile to my account so you can buy the ones you want. Just don't spend everything on games. We still have other expenses."
 
 By the time we finished, the afternoon had nearly passed.
 
 I checked the time.
 
-"It's nearly dinner. I'll make some spaghetti. Do you want anything else?"
+"It's nearly dinner. I can make spaghetti. Would you like anything else?"
 
 Tokisaki shook her head.
 
