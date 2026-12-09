@@ -364,3 +364,52 @@
         font-size: 25px;
     }
 }
+
+
+/* PUBLICATION UPDATE AND READING METADATA */
+
+.book-update-meta {
+    display: grid;
+    gap: 7px;
+    margin: 16px 0 0;
+    padding-top: 13px;
+    border-top: 1px solid var(--border);
+}
+
+.book-update-meta > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.book-update-meta dt {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.book-update-meta dd {
+    margin: 0;
+    color: var(--text);
+    font-size: 10px;
+    text-align: right;
+}
+
+.order-entry.unavailable {
+    cursor: default;
+    pointer-events: none;
+}
+
+.order-entry.unavailable:hover {
+    background: transparent;
+}
+
+@media (max-width: 650px) {
+    .book-update-meta > div {
+        align-items: flex-start;
+    }
+
+    .book-update-meta dd {
+        max-width: 58%;
+    }
+}
