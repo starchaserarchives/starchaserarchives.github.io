@@ -5,7 +5,7 @@
         "category": "Primary Books",
         "order": 1,
         "page": "books/rhealline.html",
-        "cover": "images/cover_Rhealline.png",
+        "cover": "../images/cover_Rhealline.png",
         "status": "available",
         "releaseStatus": "work-in-progress",
         "lastUpdated": "2026-12-09",
